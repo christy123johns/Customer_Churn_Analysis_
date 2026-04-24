@@ -1,21 +1,31 @@
 Credit Card Churn Analysis & Prediction
 
-Project Overview
-This project provides a comprehensive solution for analyzing customer attrition and predicting future churners. By integrating SQL Server for data warehousing, Python for machine learning, and Power BI for executive-level storytelling, this project bridges the gap between raw data and actionable business strategy.
+
+Developed a comprehensive churn analysis pipeline by using SQL Server for ETL and a Random Forest model to identify high-risk telecom customers based on service usage, contract types, and payment behavior. Designed an interactive Power BI dashboard that translates complex churn predictions into clear visual insights, helping stakeholders pinpoint why customers leave and how to improve retention rates.
+
+
+Project Overview: Telecom Churn Intelligence Suite
+This project delivers an end-to-end analytical solution designed to combat customer attrition in the competitive telecommunications sector. By synthesizing SQL Server for data engineering, Python for predictive modeling, and Power BI for executive storytelling, this project transforms raw service usage data into a proactive retention strategy.
 
 Tech Stack
-Database: SQL Server (SSMS) - ETL, Data Cleaning, & View Creation.
-Analysis: Python (Jupyter Notebook) - Scikit-Learn, Pandas, NumPy.
-Modeling: Random Forest Classifier (Machine Learning).
+Data Engineering: SQL Server (SSMS) — ETL, Data Cleaning, & View Optimization.
+Machine Learning: Python (Jupyter) — Scikit-Learn, Pandas, NumPy.
+Model Architecture: Random Forest Classifier (Optimized for imbalanced churn data).
+Business Intelligence: Power BI — DAX Measures & Predictive Visualizations.
 
 
 Key Insights & Features
-ETL Pipeline: Cleaned and transformed 10,000+ customer records in SQL to ensure data integrity.
-Churn Prediction: Trained a Random Forest model to identify at-risk customers with high accuracy.
-Executive Dashboard:
-Summary Page: High-level KPIs (Churn Rate, Total Revenue Loss, Customer Demographics).
-Churner Profile: Deep dive into specific segments (Contract type, tenure, and payment methods).
-Prediction View: Interactive list of "Likely-to-Churn" customers for targeted marketing retention.
+Scalable ETL Pipeline: Cleaned and standardized 10,000+ telecom records, handling missing values and service-specific categorical encoding.
+Predictive Modeling: Deployed a Random Forest model to calculate churn probability, identifying high-risk customers based on contract type and monthly charges.
+Executive Intelligence Dashboard:
+Summary Page: Real-time tracking of Churn Rate, Revenue at Risk, and Demographic trends.
+Churner Profile: Granular analysis of service triggers.
+Retention View: A prioritized "Action List" of predicted churners for targeted marketing intervention.
+
+🎯 Project Goals & Metrics
+Objective: Define the "Churner Profile" to reduce annual attrition.
+Primary Metrics: Churn Rate (%), Total Revenue Loss, and Model Accuracy/F1-Score.
+
 
 
 Project Goals & Metrics
